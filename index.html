@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="蔡远的个人作品集，记录 AI Agent、后端开发、个人项目与开源贡献。">
+<meta name="theme-color" content="#141912">
+<link rel="canonical" href="https://nothingyuancando.github.io/">
+<link rel="stylesheet" href="style.css">
+<title>蔡远 · 个人作品集</title>
+</head>
+<body>
+<header class="site-header wrap">
+  <a class="brand" href="#top">蔡远 <span>Tsai Yuan</span></a>
+  <nav aria-label="页面导航"><a href="#projects">个人项目</a><a href="#team">团队项目</a><a href="#open-source">开源贡献</a></nav>
+</header>
+<main class="wrap" id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> AI AGENT / BACKEND</p>
+      <h1 id="hero-title">蔡远<span>.</span></h1>
+      <p class="hero-title">AI Agent 应用与后端开发</p>
+      <p class="intro">我喜欢把实际业务问题做成能用的工具。做过金融研究、商品图生成和个性化学习，也参与开源 Agent 框架与客户端的维护。</p>
+      <a class="button" href="https://github.com/nothingyuancando">GitHub 主页</a>
+    </div>
+    <div class="visual" aria-hidden="true"><div class="grid"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="core"></div><i class="node node-a"></i><i class="node node-b"></i><i class="node node-c"></i><span class="visual-label label-a">INPUT</span><span class="visual-label label-b">CONTEXT</span><span class="visual-label label-c">OUTPUT</span></div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title" class="section">
+    <div class="section-heading"><p class="eyebrow">INDEPENDENT WORK</p><h2 id="projects-title">个人项目</h2></div>
+    <article class="featured">
+      <div><p class="tag">金融研究 · AI AGENT</p><h3>QuantPilot</h3><p>用自然语言研究股票、ETF 和公司经营表现。系统获取行情与财务数据，组织多 Agent 并行分析，交付带数据来源的交互看板。后端保存任务进度，支持故障接管和交付验收。</p><a class="project-link" href="https://github.com/nothingyuancando/QuantPilot">查看项目</a></div>
+      <div class="workflow" aria-label="QuantPilot 工作流程"><span>提出研究问题</span><span>获取数据与证据</span><span>并行分析</span><span>校验与交付看板</span></div>
+    </article>
+    <div class="cards">
+      <article><p class="tag">模型训练 · 执行评测</p><h3>QuantPilot 工具调用后训练</h3><p>用金融数据查询、页面交付和错误恢复任务，研究小模型如何更可靠地调用工具。构建可重放的数据并完成小规模 SFT 与强化学习对照，正式评测仍在推进。</p><a class="project-link" href="https://github.com/nothingyuancando/qwen-finance-sft">查看项目</a></article>
+      <article><p class="tag">教育应用</p><h3>AI 个性化学习平台</h3><p>在学习空间里导入资料，用复述、AI 追问、闪卡和测验检查掌握情况，找到下一步该复习的知识点。</p><a class="project-link" href="https://github.com/nothingyuancando/Personalized-learning-platform">查看项目</a></article>
+      <article><p class="tag">创意原型</p><h3>微软大战代码</h3><p>一个可在网页或 VS Code Webview 运行的桌面幸存者小游戏，包含自动攻击、升级选择和程序员梗道具。</p><a class="project-link" href="https://github.com/nothingyuancando/Misrosoft-VS-code">查看项目</a></article>
+      <article><p class="tag">学习笔记</p><h3>408 计算机基础笔记</h3><p>整理数据结构、计算机组成原理、操作系统与计算机网络的学习笔记。</p><a class="project-link" href="https://github.com/nothingyuancando/408-CS-Exam-Notes">查看项目</a></article>
+    </div>
+  </section>
+
+  <section id="team" aria-labelledby="team-title" class="section">
+    <div class="section-heading"><p class="eyebrow">COLLABORATION</p><h2 id="team-title">团队项目</h2></div>
+    <div class="rows">
+      <article><h3>电商商品图工作台</h3><p>参与商品图生成流程，涉及任务接口、后台执行、提示词组装和 MinIO 图片存储，帮助运营在同一个工作台处理出图任务和结果。</p><a class="project-link" href="https://github.com/tiammomo/moyuan-shop">项目仓库</a></article>
+      <article><h3>团队版 QuantPilot</h3><p>参与金融研究看板开发，修复前端展示和持仓分析问题。</p><a class="project-link" href="https://github.com/tiammomo/QuantPilot">项目仓库</a></article>
+      <article><h3>Chenxy-23 个人站点</h3><p>参与站点代码维护，有公开提交记录。</p><a class="project-link" href="https://github.com/Chenxy-23/Chenxy-23.github.io">项目仓库</a></article>
+    </div>
+  </section>
+
+  <section id="open-source" aria-labelledby="oss-title" class="section">
+    <div class="section-heading"><p class="eyebrow">OPEN SOURCE</p><h2 id="oss-title">开源贡献</h2></div>
+    <div class="rows">
+      <article><h3>Cindy</h3><p>跨平台 AI Agent 客户端。修复多窗口并发引发的会话状态回滚，改进会话迁移与运行时管理，并兼容部分缺少响应头的 SSE 流。</p><a class="project-link" href="https://github.com/makecindy/cindy">项目仓库</a></article>
+      <article><h3>ByteDance DeerFlow</h3><p>长任务 Agent 框架。修复 MindIE 流式代码围栏解析，保留提示词缓存前缀，收紧沙箱容器清理范围。</p><a class="project-link" href="https://github.com/bytedance/deer-flow">项目仓库</a></article>
+      <article><h3>Alibaba Open Code Review</h3><p>为代码审查工具增加 Qwen Cloud Token Plan 内置供应商，方便用户直接选择通义千问服务。</p><a class="project-link" href="https://github.com/alibaba/open-code-review">项目仓库</a></article>
+      <article><h3>OpenHands</h3><p>提交了 Vercel 构建中保留 Git SSH 地址改写的修复。</p><a class="project-link" href="https://github.com/OpenHands/OpenHands">项目仓库</a></article>
+      <article><h3>AgentUniverse</h3><p>提交了异步任务取消向同步调用方传递的修复。</p><a class="project-link" href="https://github.com/agentuniverse-ai/agentUniverse">项目仓库</a></article>
+      <article><h3>OpenLogi</h3><p>提出并提交了 DPI 按键手势绑定的实现。</p><a class="project-link" href="https://github.com/AprilNEA/OpenLogi">项目仓库</a></article>
+      <article><h3>i-have-adhd</h3><p>提交了输出风格评测的修订，按用户表达的意图判断编辑任务。</p><a class="project-link" href="https://github.com/ayghri/i-have-adhd">项目仓库</a></article>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer"><span>蔡远 · Tsai Yuan</span><a href="https://github.com/nothingyuancando">nothingyuancando on GitHub</a></footer>
+</body>
+</html>
